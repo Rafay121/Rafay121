@@ -1,29 +1,7 @@
-<h1 align="center">MOHAMMED RAFAY</h1>
+Building **[MemorySync](https://memorysync.io)**: long-term memory for AI agents and apps.
 
-<p align="center">
-  🧠 <b>Founder, <a href="https://memorysync.io">MemorySync</a></b> · Memory infrastructure for autonomous systems
-</p>
+Agents don't fail because the model is weak. They fail because they forget: every new session, tool or teammate starts from zero. MemorySync gives every agent the same memory of each user, through one API.
 
-<p align="center">
-  Agents don't fail because the model is weak. They fail because their state is mismanaged. I build the layer that fixes that.
-</p>
+Since January 2026 we've shipped a managed memory API with SDKs for Python and TypeScript, a CLI, a remote MCP server and 50+ integrations, including Claude Code, Cursor, LangChain, CrewAI, n8n, Dify, Pipecat and LiveKit. Our open-source plugins, examples and benchmarks live at [@memorysyncio](https://github.com/memorysyncio).
 
-## ⚙️ Focus & Core Architecture
-
-Context windows are finite and tokens are a budget. I work on keeping long-running agents fast, cheap, and coherent:
-
-- 🗄️ **Long-term retention** that outlives the context window and carries across sessions and tools
-- 🕸️ **Memory graphs** that retrieve by relationship and meaning, not just vector similarity
-- 🎯 **Adaptive retrieval** that returns the smallest useful slice instead of everything that loosely matches
-- 🔥 **Hot / warm / cold tiering** that moves memory between tiers based on how it is actually used, so token bloat stays under control
-
-## 🚀 Active Projects
-
-**[MemorySync](https://memorysync.io)** is production memory infrastructure for AI agents.
-
-- 🔒 **Core engine:** a managed service
-- 🔌 **Framework adapters:** fully open-source at [@memorysyncio](https://github.com/memorysyncio), with native support for Claude Code, Cursor, n8n, Dify, Pipecat, LangGraph, Agno, Mastra, Vercel AI SDK, and CrewAI
-
-## 🛠️ Core Tooling Systems
-
-Vector index runtimes for low-latency recall, async streaming pipelines that keep memory writes off the agent's hot path, and containerized server architectures built for reproducible deployment.
+[rafay@memorysync.io](mailto:rafay@memorysync.io) · [memorysync.io](https://memorysync.io) · [Docs](https://docs.memorysync.io) · [X](https://x.com/memorysyncio) · [LinkedIn](https://www.linkedin.com/company/memorysyncio)

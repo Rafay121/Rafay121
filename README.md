@@ -1,9 +1,12 @@
-Founder of **[MemorySync](https://memorysync.io)**, long-term memory for AI agents and apps.
+<h1 align="center">Hi, I'm Rafay 👋</h1>
 
-In the winter of 2026 I was building live voice agents that remembered everything and still got people wrong. A caller would mention a move to another city, and weeks later the agent would suggest something near the old one. Both cities were saved, and the search kept choosing the wrong one. My coding agents did the same with decisions that had already been changed.
+I'm the founder of [MemorySync](https://memorysync.io), memory for AI agents. I like building tools that other developers build on.
 
-Saving what people say is the easy part. Knowing which of it is still true is the hard part, so I built that once, as an API any agent can use. That is MemorySync.
+- Working on: retrieval, and knowing which memories are still true
+- In the open: plugins for Claude Code and Cursor, and integrations for Dify, n8n, Pipecat and LiveKit, all at [@memorysyncio](https://github.com/memorysyncio)
+- Before this: voice agents for live calls, and coding agents
+- One strong opinion: most agents fail because of bad state, not a weak model
 
-Today it has SDKs for Python and TypeScript, a CLI, a remote MCP server and 50+ integrations, including Claude Code, Cursor, LangChain, CrewAI, n8n, Dify, Pipecat and LiveKit. Our open-source plugins, examples and benchmarks live at [@memorysyncio](https://github.com/memorysyncio).
+The best way to reach me is [email](mailto:rafay@memorysync.io). I'm always happy to talk about agents, retrieval and voice.
 
-[rafay@memorysync.io](mailto:rafay@memorysync.io) · [memorysync.io](https://memorysync.io) · [Docs](https://docs.memorysync.io) · [X](https://x.com/memorysyncio) · [LinkedIn](https://www.linkedin.com/in/mohammed-rafayy/)
+[X](https://x.com/memorysyncio) · [LinkedIn](https://www.linkedin.com/in/mohammed-rafayy/)
